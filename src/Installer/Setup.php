@@ -214,9 +214,9 @@ final class Setup
         self::injectRemoteMarker($envPath, 'WPSALTS', $config['salts_url'] ?? '', $io);
         self::injectRemoteMarker($envPath, 'WPLICENSES', $config['licenses_url'] ?? '', $io);
 
-				$dbUser = self::ask($io, 'Database username', 'root');
+				$dbUser = self::ask($io, 'Database user', 'root');
         $dbPass = self::ask($io, 'Database password', '');
-				$dbName = self::ask($io, 'Database username', 'wordpress');
+				$dbName = self::ask($io, 'Database name', 'wordpress');
         $dbPrefix = self::ask($io, 'Database prefix', 'vmst_');
 				$dbHost = self::ask($io, 'Database host', '127.0.0.1');
 
