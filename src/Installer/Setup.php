@@ -212,7 +212,8 @@ final class Setup
 
         $io->write('<info>Configuring environment variables…</info>');
         self::injectRemoteMarker($envPath, 'WPSALTS', $config['salts_url'] ?? '', $io);
-        self::injectRemoteMarker($envPath, 'WPLICENSES', $config['licenses_url'] ?? '', $io);
+        // Licenties worden niet meer via de .env geïnjecteerd; de bvdb-support
+        // plugin beheert die nu. (Voorheen: WPLICENSES-marker uit licenses_url.)
 
 				$dbUser = self::ask($io, 'Database user', 'root');
         $dbPass = self::ask($io, 'Database password', '');
