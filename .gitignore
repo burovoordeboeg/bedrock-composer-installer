@@ -1,5 +1,10 @@
-.env
-config
-public
-vendor
-composer.lock
+# Lokale install-artefacten (alleen in de repo-root; build/templates blijft wél getrackt)
+/.env
+/config
+/public
+/vendor
+/composer.lock
+
+# Build-output (setup.tar.gz wordt gegenereerd en handmatig geüpload)
+/.build/
+/setup.tar.gz

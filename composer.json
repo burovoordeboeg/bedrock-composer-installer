@@ -83,6 +83,7 @@
         }
     },
     "scripts": {
-        "bvdb:setup": "BvdB\\Installer\\Setup::run"
+        "bvdb:setup": "BvdB\\Installer\\Setup::run",
+        "build:setup": "@php build/build-setup.php"
     }
 }
